@@ -12,7 +12,7 @@ class Aluno:
 
         self.classificar_media()
 
-#criamos a função para classificar a média do aluno
+#criamos a função para classificar a média do aluno e definir sua situação.
 
     def classificar_media(self):
         if self.media >= 7:
